@@ -1,0 +1,83 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgba(5, 7, 19, 0.9);
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.form-container {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 40px 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(255, 166, 0, 0.3);
+}
+.profile-image {
+  text-align: center;
+}
+.profile-image img {
+  margin-bottom: 0px;
+  width: 90px;
+  border: 3px solid rgb(125, 151, 255);
+  border-radius: 50%;
+}
+.profile-image h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+.profile-image p {
+  color: gray;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* use for username */
+.username,
+.password,
+.forget-password-text,
+.login,
+.Register-text {
+  margin-top: 10px;
+}
+.username input {
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid gray;
+  padding: 10px 20px;
+}
+.password input {
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid gray;
+  padding: 10px 20px;
+}
+.login {
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #130f40;
+  color: white;
+  font-size: 15px;
+  padding: 10px 20px;
+}
+.forget-password-text {
+  text-align: right;
+}
+.forget-password-text:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.Register-text {
+  text-align: center;
+}
+.Register-text a {
+  text-decoration: none;
+  font-weight: bold;
+}

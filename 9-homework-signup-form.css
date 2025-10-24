@@ -1,0 +1,75 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgba(5, 7, 19, 0.9);
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.form-container {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 40px 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(255, 166, 0, 0.3);
+}
+
+.signup-text,
+.username,
+.password,
+.signup-button,
+.login-text,
+.name {
+  margin-bottom: 20px;
+}
+
+.signup-text {
+  text-align: center;
+}
+.register {
+  margin-top: 10px;
+  margin-bottom: 2px;
+  font-size: 30px;
+  color: darkblue;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.text-info {
+  font-weight: normal;
+  color: gray;
+}
+.name {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.signup {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #130f40;
+  color: white;
+  font-size: 15px;
+}
+.login-text {
+  text-align: center;
+}
+.login-text a {
+  color: #130f40;
+  font-weight: bold;
+  text-decoration: none;
+}
